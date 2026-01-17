@@ -1,0 +1,145 @@
+%PDF-1.4
+1 0 obj
+<<
+/Type /Catalog
+/Pages 2 0 R
+>>
+endobj
+
+2 0 obj
+<<
+/Type /Pages
+/Kids [3 0 R]
+/Count 1
+>>
+endobj
+
+3 0 obj
+<<
+/Type /Page
+/Parent 2 0 R
+/MediaBox [0 0 612 792]
+/Contents 4 0 R
+/Resources <<
+/Font <<
+/F1 5 0 R
+>>
+>>
+>>
+endobj
+
+4 0 obj
+<<
+/Length 1200
+>>
+stream
+BT
+/F1 24 Tf
+50 750 Td
+(VACHANA A) Tj
+0 -40 Td
+/F1 16 Tf
+(Software Developer & AI/ML Enthusiast) Tj
+0 -30 Td
+(Email: avachana0@gmail.com) Tj
+0 -20 Td
+(Location: Bangalore, India) Tj
+0 -20 Td
+(GitHub: github.com/Vach-cmd) Tj
+0 -20 Td
+(LinkedIn: linkedin.com/in/vachana-a-130602277) Tj
+
+0 -50 Td
+/F1 18 Tf
+(EDUCATION) Tj
+0 -25 Td
+/F1 14 Tf
+(B.E. in Artificial Intelligence and Machine Learning) Tj
+0 -15 Td
+(Bangalore Institute of Technology) Tj
+0 -15 Td
+(Expected May 2026 | GPA: 8.7) Tj
+
+0 -40 Td
+/F1 18 Tf
+(EXPERIENCE) Tj
+0 -25 Td
+/F1 14 Tf
+(AI Developer Intern) Tj
+0 -15 Td
+(CellStrat Information Systems Pvt. Ltd. | Apr - May 2025) Tj
+0 -15 Td
+(• Developed AI-powered Virtual Triage Assistant) Tj
+0 -15 Td
+(• Implemented frontend using React.js and TypeScript) Tj
+0 -15 Td
+(• Worked on AI/ML solutions for healthcare applications) Tj
+
+0 -30 Td
+(Event Lead) Tj
+0 -15 Td
+(NODEDOTAI | Dec 2023 - April 2025) Tj
+0 -15 Td
+(• Led events team for smooth execution of cultural events) Tj
+0 -15 Td
+(• Brought innovative ideas to elevate club activities) Tj
+
+0 -40 Td
+/F1 18 Tf
+(PROJECTS) Tj
+0 -25 Td
+/F1 14 Tf
+(AI-Assisted Surgical Training System) Tj
+0 -15 Td
+(• Winner of Cellverse Hackathon 2025) Tj
+0 -15 Td
+(• Built AI model for cataract surgery analysis) Tj
+
+0 -25 Td
+(Smart Card System with NFC Technology) Tj
+0 -15 Td
+(• Developed contactless data exchange system) Tj
+
+0 -25 Td
+(AI Food Waste Management System) Tj
+0 -15 Td
+(• Comprehensive inventory and donation platform) Tj
+
+0 -40 Td
+/F1 18 Tf
+(SKILLS) Tj
+0 -25 Td
+/F1 14 Tf
+(Programming: Python, C, Java, HTML, CSS, JavaScript) Tj
+0 -15 Td
+(AI/ML: Machine Learning, NLP, Data Visualization) Tj
+0 -15 Td
+(Tools: Git, MongoDB, Power BI, React.js, Streamlit) Tj
+ET
+endstream
+endobj
+
+5 0 obj
+<<
+/Type /Font
+/Subtype /Type1
+/BaseFont /Helvetica
+>>
+endobj
+
+xref
+0 6
+0000000000 65535 f 
+0000000009 00000 n 
+0000000058 00000 n 
+0000000115 00000 n 
+0000000274 00000 n 
+0000001526 00000 n 
+trailer
+<<
+/Size 6
+/Root 1 0 R
+>>
+startxref
+1625
+%%EOF
